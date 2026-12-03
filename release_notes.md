@@ -1,11 +1,12 @@
-# XPense v1.2.1
+# XPense v1.2.2
 
 **Android Update Release · 2026**
 
-- Added an in-app update notification backed by the website's `update.json` manifest.
-- Refreshed the Android launcher icon with adaptive-icon and legacy launcher support.
-- Corrected expense distribution donut-chart arc direction and full-ring rendering.
-- Retained local transaction data and Android in-place upgrade compatibility.
+- Replaced the persistent dashboard update card with a compact white-and-purple update popup over the Home content.
+- Added a bell-and-alert icon, concise version message, and Install Update button.
+- The update prompt is remembered per available version and shown at most once every seven days if ignored.
+- After installing the offered version, version comparison automatically stops showing that update prompt.
+- Retained the adaptive Android launcher icon and expense distribution chart fix from version 1.2.1.
 
 ---
 
