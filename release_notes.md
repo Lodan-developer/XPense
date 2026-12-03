@@ -1,3 +1,14 @@
+# XPense v1.2.1
+
+**Android Update Release · 2026**
+
+- Added an in-app update notification backed by the website's `update.json` manifest.
+- Refreshed the Android launcher icon with adaptive-icon and legacy launcher support.
+- Corrected expense distribution donut-chart arc direction and full-ring rendering.
+- Retained local transaction data and Android in-place upgrade compatibility.
+
+---
+
 # XPense v1.0.0
 
 **Official First Release**
