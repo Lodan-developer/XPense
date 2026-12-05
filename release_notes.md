@@ -1,3 +1,13 @@
+# XPense v1.2.3
+
+**Android Update Release · 2026**
+
+- Fixed date-label alignment in the Monthly Cash Flow chart.
+- Improved alignment between the chart's date labels, vertical grid lines and plotted data.
+- Preserved the existing dashboard layout and chart functionality.
+
+---
+
 # XPense v1.2.2
 
 **Android Update Release · 2026**
@@ -22,8 +32,6 @@
 | Framework | .NET 10 MAUI |
 | Database | SQLite |
 | Release Year | 2026 |
-
----
 
 ## 1. Introduction
 
