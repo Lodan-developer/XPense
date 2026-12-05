@@ -1,5 +1,5 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "apkUrl": "https://raw.githubusercontent.com/Lodan-developer/XPense/main/co.vid.xpense-Signed.apk",
-  "releaseNotes": "A cleaner update notification now appears over the Home screen and is shown no more than once a week until you update. The refreshed Android icon and analytics chart fix are included. Your financial data remains on your device."
+  "releaseNotes": "Bug fixes and improvements. See the release notes for details."
 }
